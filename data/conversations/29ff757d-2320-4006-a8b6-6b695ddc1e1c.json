@@ -1,0 +1,31 @@
+{
+  "id": "29ff757d-2320-4006-a8b6-6b695ddc1e1c",
+  "title": "New Conversation",
+  "created_at": "2025-11-11T07:43:12.633904+00:00",
+  "updated_at": "2025-11-16T23:01:41.693363+00:00",
+  "model": "claude-sonnet-4-20250514",
+  "messages": [
+    {
+      "id": "c0d42c2d-8c3e-4452-b375-a19c9b6158b9",
+      "role": "user",
+      "content": "create simple function",
+      "timestamp": "2025-11-16T23:01:35.558448+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "6c95385d-4022-45c2-9113-036341b75576",
+      "role": "assistant",
+      "content": "Here are some simple function examples in different programming languages:\n\n## Python\n```python\n# Simple greeting function\ndef greet(name):\n    return f\"Hello, {name}!\"\n\n# Usage\nprint(greet(\"Alice\"))  # Output: Hello, Alice!\n```\n\n## JavaScript\n```javascript\n// Simple addition function\nfunction add(a, b) {\n    return a + b;\n}\n\n// Usage\nconsole.log(add(5, 3)); // Output: 8\n```\n\n## Python - More Examples\n```python\n# Check if number is even\ndef is_even(number):\n    return number % 2 == 0\n\n# Calculate square\ndef square(x):\n    return x * x\n\n# Get maximum of two numbers\ndef get_max(a, b):\n    if a > b:\n        return a\n    else:\n        return b\n\n# Usage examples\nprint(is_even(4))      # True\nprint(square(5))       # 25\nprint(get_max(10, 7))  # 10\n```\n\n## JavaScript Arrow Function\n```javascript\n// Modern JavaScript arrow function\nconst multiply = (x, y) => x * y;\n\n// Usage\nconsole.log(multiply(4, 6)); // Output: 24\n```\n\nWhich programming language would you like me to focus on, or would you like to see a specific type of function?",
+      "timestamp": "2025-11-16T23:01:41.693336+00:00",
+      "metadata": {
+        "model": "claude-sonnet-4-20250514",
+        "finish_reason": "stop",
+        "tokens": {
+          "input": 10,
+          "output": 321,
+          "total": 331
+        }
+      }
+    }
+  ]
+}

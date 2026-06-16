@@ -1,0 +1,44 @@
+{
+  "id": "696679d6-5dfe-4dbf-aa30-43acddd63079",
+  "title": "New Conversation",
+  "created_at": "2025-11-17T07:47:58.264292+00:00",
+  "updated_at": "2025-11-17T07:56:24.470446+00:00",
+  "model": "claude-sonnet-4-20250514",
+  "messages": [
+    {
+      "id": "a8093363-f891-47d7-9b59-5d27aceb6090",
+      "role": "user",
+      "content": "story please",
+      "timestamp": "2025-11-17T07:51:11.760472+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "a1b06f84-de9c-4447-a1b3-eac1fccffbd7",
+      "role": "user",
+      "content": "again",
+      "timestamp": "2025-11-17T07:51:21.254029+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "bc78a40e-fe93-42f4-9af4-0ed1a6b06cdd",
+      "role": "user",
+      "content": "again",
+      "timestamp": "2025-11-17T07:52:16.325962+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "67f408bc-1df9-4fed-9f2a-f5f607b9604d",
+      "role": "user",
+      "content": "again",
+      "timestamp": "2025-11-17T07:53:34.404267+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "e3d84a24-2438-4005-9104-321615459a87",
+      "role": "user",
+      "content": "again",
+      "timestamp": "2025-11-17T07:56:24.470435+00:00",
+      "metadata": {}
+    }
+  ]
+}

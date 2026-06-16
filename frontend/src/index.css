@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', sans-serif;
+}
+
+/* Dark theme for select dropdowns - force override all styles */
+select,
+select:focus,
+select:active,
+select:hover {
+  background-color: #1f2937 !important; /* gray-800 */
+  background-image: none !important;
+  color: #e5e7eb !important; /* gray-200 */
+  -webkit-appearance: none !important;
+  -moz-appearance: none !important;
+  appearance: none !important;
+}
+
+select option,
+select option:checked,
+select option:hover {
+  background-color: #1f2937 !important; /* gray-800 */
+  color: #e5e7eb !important; /* gray-200 */
+}

@@ -1,0 +1,38 @@
+{
+  "id": "14127cfd-7472-4a9a-be31-2fd8660504d2",
+  "title": "New Conversation",
+  "created_at": "2025-11-17T03:11:14.597356+00:00",
+  "updated_at": "2025-11-17T07:45:32.422940+00:00",
+  "model": "claude-sonnet-4-20250514",
+  "messages": [
+    {
+      "id": "555f7e87-46a9-4935-b5f0-5161bf16244d",
+      "role": "user",
+      "content": "write a latex equation\\",
+      "timestamp": "2025-11-17T03:12:02.866612+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "f9504fe8-db64-4a30-8e5e-82e88677c1ee",
+      "role": "assistant",
+      "content": "Here's a LaTeX equation example:\n\n```latex\n\\begin{equation}\nE = mc^2\n\\end{equation}\n```\n\nOr for an inline equation:\n```latex\nThe quadratic formula is $x = \\frac{-b \\pm \\sqrt{b^2 - 4ac}}{2a}$.\n```\n\nFor a more complex example:\n```latex\n\\begin{align}\n\\nabla \\times \\vec{\\mathbf{B}} -\\, \\frac1c\\, \\frac{\\partial\\vec{\\mathbf{E}}}{\\partial t} &= \\frac{4\\pi}{c}\\vec{\\mathbf{j}} \\\\\n\\nabla \\cdot \\vec{\\mathbf{E}} &= 4 \\pi \\rho \\\\\n\\nabla \\times \\vec{\\mathbf{E}}\\, +\\, \\frac1c\\, \\frac{\\partial\\vec{\\mathbf{B}}}{\\partial t} &= \\vec{\\mathbf{0}} \\\\\n\\nabla \\cdot \\vec{\\mathbf{B}} &= 0\n\\end{align}\n```\n\nWould you like me to write a specific type of equation or show you other LaTeX math formatting options?",
+      "timestamp": "2025-11-17T03:12:09.469288+00:00",
+      "metadata": {
+        "model": "claude-sonnet-4-20250514",
+        "finish_reason": "stop",
+        "tokens": {
+          "input": 12,
+          "output": 299,
+          "total": 311
+        }
+      }
+    },
+    {
+      "id": "bab98a48-cad6-4ba9-955e-bde7fccb8c58",
+      "role": "user",
+      "content": "another",
+      "timestamp": "2025-11-17T03:21:57.942098+00:00",
+      "metadata": {}
+    }
+  ]
+}

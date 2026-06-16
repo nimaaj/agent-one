@@ -1,0 +1,23 @@
+{
+  "id": "c16a5398-d711-42db-b15c-d9600a49213d",
+  "title": "New Conversation",
+  "created_at": "2025-11-17T08:20:21.035469+00:00",
+  "updated_at": "2025-11-17T08:20:27.312343+00:00",
+  "model": "claude-sonnet-4-20250514",
+  "messages": [
+    {
+      "id": "e27145c1-61ab-475b-91be-5183f353e6e9",
+      "role": "user",
+      "content": "test",
+      "timestamp": "2025-11-17T08:20:24.756106+00:00",
+      "metadata": {}
+    },
+    {
+      "id": "f71c3c57-e610-4e30-810a-40ea24c8ee43",
+      "role": "assistant",
+      "content": "Hello! I'm here and ready to help. Is there anything specific you'd like to test or discuss?",
+      "timestamp": "2025-11-17T08:20:27.312331+00:00",
+      "metadata": {}
+    }
+  ]
+}
